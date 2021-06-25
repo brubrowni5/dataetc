@@ -1,4 +1,5 @@
 # Data Ethics Club meeting [DD-MM-YY, MEETING-TIME UK time](LINK-TO-TIMEDATE)
+
 <!-- 
 TODO:
 - [ ] Change to a new branch (DD-MM-YY_meeting)
@@ -10,7 +11,8 @@ TODO:
 - [ ] Create or edit the calendar invite to copy and paste this info over and send it/send an update.
 - [ ] Maybe tweet it? #DataEthicsClub @jgiBristol
 
-Repeat meeting link is currently: https://bristol-ac-uk.zoom.us/j/99654848727?pwd=dzUvQUErTGREYUNzb3ExMnJON3pDUT09
+Repeat meeting link is currently: https://bristol-ac-uk.zoom.us/j/94475153265
+
 
 Usual time 13:00-14:00
 -->
