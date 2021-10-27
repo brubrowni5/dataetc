@@ -1,4 +1,4 @@
-# Data Ethics Club meeting [DD-MM-YY, MEETING-TIME UK time](LINK-TO-TIMEDATE)
+# Data Ethics Club meeting [DD-MM-YY, 1pm UK time](LINK-TO-TIMEDATE)
 
 <!-- 
 TODO:
